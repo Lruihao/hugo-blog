@@ -598,7 +598,7 @@
   },
   "SchemaStore/schemastore": {
     "created_at": "2014-11-18T01:02:10Z",
-    "updated_at": "2026-11-22T15:15:24Z",
+    "updated_at": "2026-11-28T17:50:18Z",
     "full_name": "SchemaStore/schemastore",
     "name": "schemastore",
     "html_url": "https://github.com/SchemaStore/schemastore",
@@ -610,8 +610,8 @@
     "archived": false,
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 3892,
-    "forks_count": 2434,
+    "stargazers_count": 3896,
+    "forks_count": 2447,
     "owner": {
       "login": "SchemaStore",
       "html_url": "https://github.com/SchemaStore",
@@ -655,7 +655,7 @@
   },
   "gohugoio/hugo": {
     "created_at": "2013-07-04T15:26:26Z",
-    "updated_at": "2026-11-23T06:55:45Z",
+    "updated_at": "2026-11-30T07:46:54Z",
     "full_name": "gohugoio/hugo",
     "name": "hugo",
     "html_url": "https://github.com/gohugoio/hugo",
@@ -675,8 +675,8 @@
       "hugo",
       "static-site-generator"
     ],
-    "stargazers_count": 90551,
-    "forks_count": 8528,
+    "stargazers_count": 90601,
+    "forks_count": 8581,
     "owner": {
       "login": "gohugoio",
       "html_url": "https://github.com/gohugoio",
@@ -689,7 +689,7 @@
   },
   "hugo-fixit/FixIt": {
     "created_at": "2021-12-16T03:35:27Z",
-    "updated_at": "2026-11-20T17:33:41Z",
+    "updated_at": "2026-11-25T21:16:21Z",
     "full_name": "hugo-fixit/FixIt",
     "name": "FixIt",
     "html_url": "https://github.com/hugo-fixit/FixIt",
@@ -712,8 +712,8 @@
       "pwa",
       "pwa-app"
     ],
-    "stargazers_count": 1128,
-    "forks_count": 138,
+    "stargazers_count": 1129,
+    "forks_count": 141,
     "owner": {
       "login": "hugo-fixit",
       "html_url": "https://github.com/hugo-fixit",
@@ -1040,7 +1040,7 @@
   },
   "hugo-fixit/hugo-fixit-starter1": {
     "created_at": "2022-09-27T15:23:38Z",
-    "updated_at": "2026-11-08T05:35:42Z",
+    "updated_at": "2026-11-25T06:46:03Z",
     "full_name": "hugo-fixit/hugo-fixit-starter1",
     "name": "hugo-fixit-starter1",
     "html_url": "https://github.com/hugo-fixit/hugo-fixit-starter1",
@@ -1058,7 +1058,7 @@
       "hugo-fixit",
       "hugo-fixit-starter"
     ],
-    "stargazers_count": 19,
+    "stargazers_count": 20,
     "forks_count": 4,
     "owner": {
       "login": "hugo-fixit",
@@ -1288,7 +1288,7 @@
   },
   "mdn/translated-content": {
     "created_at": "2020-12-08T19:38:24Z",
-    "updated_at": "2026-11-21T13:08:07Z",
+    "updated_at": "2026-11-29T17:42:36Z",
     "full_name": "mdn/translated-content",
     "name": "translated-content",
     "html_url": "https://github.com/mdn/translated-content",
@@ -1307,8 +1307,8 @@
       "web-development",
       "web-platform"
     ],
-    "stargazers_count": 2048,
-    "forks_count": 8309,
+    "stargazers_count": 2052,
+    "forks_count": 8313,
     "owner": {
       "login": "mdn",
       "html_url": "https://github.com/mdn",
@@ -1347,13 +1347,13 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/16745751?v=4"
     },
     "readme": {
-      "content": "# CanIUse Embed\n\nEmbed up-to-date data from [caniuse.com](https://caniuse.com/) and\n[mozilla's browser compat data](https://github.com/mdn/browser-compat-data).\n\nDisplays feature support data for multiple versions of the 10 major browsers.\n\nConfigurable, reliable, and fully responsive.\n\n## Document\n\nSee [Documentation](https://caniuse-embed.vercel.app/) for more details.\n\n## Usage\n\nInclude the following javascript file in your document.\n\n```html\n<script type=\"module\" src=\"https://caniuse-embed.vercel.app/embed.js\"></script>\n```\n\nPaste this snippet where you want the embed `caniuse` to be displayed:\n\n```html\n<p class=\"ciu-embed\" data-feature=\"{feature}\" data-past=\"2\" data-future=\"3\"></p>\n```\n\nOr use the following snippet for `baseline` data:\n\n```html\n<p class=\"ciu-baseline-embed\" data-feature=\"{feature}\"></p>\n```\n\n## Example\n\n![caniuse example](./preview/caniuse.webp)\n\n![baseline example](./preview/baseline.png)\n\n## Why ?\n\nIn the past, I often embedded CanIUse data in my technical documents using [https://caniuse.bitsofco.de/](https://caniuse.bitsofco.de/). However, I found that when embedding it, it required loading [@mdn/browser-compat-data](https://github.com/mdn/browser-compat-data) (14MB) and [caniuse/full-data.json](https://github.com/Fyrd/caniuse) (4MB), totaling over 18MB of data, and then needed to be parsed at runtime, resulting in less than 10kb of effective data.\n\n**This consumes too much traffic and seriously affects loading speed!**\n\nTherefore, I decided to redevelop using [Astro](https://astro.build/) and deploy to [Vercel](https://vercel.com/).\n\nBy using **Astro** SSR, a completely independent static page is generated for each feature without requesting any data, and each page is no more than 20kb in size!\n\nMeanwhile, using Github Actions to trigger **Vercel**'s **deployment hooks** every weekend, regenerating new pages and caching them as static files every 7 days to ensure data timeliness.\n\n## Thanks\n\n- [mdn-browser-compat-data](https://github.com/mdn/browser-compat-data)\n- [Fyrd/caniuse](https://github.com/Fyrd/caniuse)\n- [web-platform-dx/web-features](https://github.com/web-platform-dx/web-features)\n\n## LICENSE\n\nMIT\n",
+      "content": "# CanIUse Embed\n\nEmbed up-to-date data from [caniuse.com](https://caniuse.com/),\n[mozilla's browser compat data](https://github.com/mdn/browser-compat-data) and\n[web-platform-dx/web-features](https://github.com/web-platform-dx/web-features).\n\nDisplays feature support data for multiple versions of the 10 major browsers.\n\nConfigurable, reliable, and fully responsive.\n\n## Document\n\nSee [Documentation](https://caniuse-embed.vercel.app/) for more details.\n\n## Usage\n\nInclude the following javascript file in your document.\n\n```html\n<script type=\"module\" src=\"https://caniuse-embed.vercel.app/embed.js\"></script>\n```\n\nIf the primary domain is unreachable, the same site is also served from the\nmirror domain `caniuse.pengzhanbo.cn`, which can be used instead:\n\n```html\n<script type=\"module\" src=\"https://caniuse.pengzhanbo.cn/embed.js\"></script>\n```\n\nPaste this snippet where you want the embed `caniuse` to be displayed:\n\n```html\n<p class=\"ciu-embed\" data-feature=\"{feature}\" data-past=\"2\" data-future=\"1\"></p>\n```\n\nOr use the following snippet for `baseline` data:\n\n```html\n<p class=\"ciu-baseline-embed\" data-feature=\"{feature}\"></p>\n```\n\n### Parameters\n\n| Attribute | Description | Default |\n| --- | --- | --- |\n| `data-feature` | Feature id, e.g. `css-grid` / `mdn-css_properties_z-index` | - |\n| `data-past` | Number of past version groups to display, `0 - 5` | `2` |\n| `data-future` | Number of future version groups to display, `0 - 3` | `1` |\n| `data-theme` | `light` / `dark` / `auto` | `auto` |\n| `data-origin` | Optional data source origin, must be an absolute `http(s)` URL | `https://caniuse-embed.vercel.app` |\n\n`embed.js` is a bundled module script without top-level imports, so it also works\nwhen the `type=\"module\"` attribute is omitted.\n\n## Data API\n\nBesides the embed component, you can request the JSON data of a single feature to\nbuild your own renderer.\n\n```bash\ncurl https://caniuse-embed.vercel.app/css-grid.json\n```\n\nThe feature id is the same as `data-feature` in the embed component, e.g.\n`css-grid`, `mdn-css_properties_z-index`.\n\n```js\nconst res = await fetch('https://caniuse-embed.vercel.app/css-grid.json')\nconst data = await res.json()\n\nconsole.log(data.status?.baseline) // 'high' | 'low' | 'discouraged' | false\n```\n\nResponse fields:\n\n| Field | Description |\n| --- | --- |\n| `id` | Unique feature id |\n| `source` | Data source: `caniuse` / `mdn` |\n| `paths` | Upstream data path, e.g. `api.navigator.requestMediaKeySystemAccess` |\n| `title` | Feature title (plain text) |\n| `description` | Feature description, may contain inline Markdown syntax |\n| `url` | Link to the feature documentation |\n| `experimental` | Whether the feature is experimental |\n| `deprecated` | Whether the feature is deprecated |\n| `prefixed` | Whether the feature requires a vendor prefix |\n| `unknown` | Whether support is unknown somewhere |\n| `flag` | Whether the feature requires a browser flag |\n| `usage` | Market share statistics: `supported` / `partial` / `total` |\n| `supports` | Support in the past 5 versions, the current version and the future 3 versions of each browser |\n| `status` | Baseline info; `null` when the feature is not covered by web-features |\n\nThe `status` field:\n\n| Field | Description |\n| --- | --- |\n| `baseline` | `high` (widely available) / `low` (newly available) / `discouraged` / `false` (not Baseline) |\n| `date` | Date when the current Baseline status was reached, `YYYY-MM-DD` |\n| `reason` | Reason for discouragement (only for `discouraged`) |\n| `support` | First version supporting the feature in each browser |\n\nThe endpoint is a static JSON file prerendered at build time. It allows cross-origin\nrequests (`Access-Control-Allow-Origin: *`) and sends `Cache-Control`, so it can be\ncached by a CDN directly.\n\n## Example\n\n![caniuse example](./preview/caniuse.webp)\n\n![baseline example](./preview/baseline.png)\n\n## Why ?\n\nIn the past, I often embedded CanIUse data in my technical documents using [https://caniuse.bitsofco.de/](https://caniuse.bitsofco.de/). However, I found that when embedding it, it required loading [@mdn/browser-compat-data](https://github.com/mdn/browser-compat-data) (14MB) and [caniuse/full-data.json](https://github.com/Fyrd/caniuse) (4MB), totaling over 18MB of data, and then needed to be parsed at runtime, resulting in less than 10kb of effective data.\n\n**This consumes too much traffic and seriously affects loading speed!**\n\nTherefore, I decided to redevelop using [Astro](https://astro.build/) and deploy to [Vercel](https://vercel.com/).\n\nBy using **Astro** static site generation, a completely independent static page is generated for each feature without requesting any data, and each page is around 12–16 KB in size!\n\nMeanwhile, a Github Actions cron job triggers the **Vercel** deployment hook every weekend, regenerating pages so that the data stays up to date.\n\n## Development\n\n```bash\npnpm install\npnpm dev      # start dev server\npnpm gendata  # regenerate data/cached.json from remote data\npnpm test     # run unit tests (vitest)\npnpm check:data # data sanity assertions against the installed datasets\npnpm check    # astro check (type check)\npnpm lint     # eslint\npnpm build    # astro check + astro build\n```\n\nData sources:\n\n- `@mdn/browser-compat-data` (npm)\n- `caniuse-db` (npm, `fulldata-json/data-2.0.json`)\n- `web-features` (npm)\n\nProduction builds always use the **latest published version** of each package: the version is\nresolved through jsDelivr before fetching, so the weekly automated build always ships the\nfreshest compatibility data (`@master` style moving branches are avoided). The resolved\nversions are printed in the build log.\n\nLocal development reads the packages installed in `node_modules` (fast, works offline).\nTo reproduce an older build, pin the versions explicitly:\n\n```bash\nCIU_BCD_VERSION=8.1.11 CIU_CANIUSE_VERSION=1.0.30001828 CIU_WEBFEATURES_VERSION=3.48.0 pnpm build\n```\n\n## Thanks\n\n- [mdn-browser-compat-data](https://github.com/mdn/browser-compat-data)\n- [Fyrd/caniuse](https://github.com/Fyrd/caniuse)\n- [web-platform-dx/web-features](https://github.com/web-platform-dx/web-features)\n- [ireade/caniuse-embed](https://github.com/ireade/caniuse-embed)\n\n## LICENSE\n\nMIT\n",
       "html_url": "https://github.com/pengzhanbo/caniuse-embed/blob/main/README.md"
     }
   },
   "soybeanjs/soybean-admin": {
     "created_at": "2021-09-08T16:13:36Z",
-    "updated_at": "2026-11-23T06:22:09Z",
+    "updated_at": "2026-11-30T07:13:31Z",
     "full_name": "soybeanjs/soybean-admin",
     "name": "soybean-admin",
     "html_url": "https://github.com/soybeanjs/soybean-admin",
@@ -1378,8 +1378,8 @@
       "vue-admin",
       "vue3"
     ],
-    "stargazers_count": 15358,
-    "forks_count": 2549,
+    "stargazers_count": 15382,
+    "forks_count": 2554,
     "owner": {
       "login": "soybeanjs",
       "html_url": "https://github.com/soybeanjs",
@@ -1392,7 +1392,7 @@
   },
   "star-history/star-history": {
     "created_at": "2015-09-23T03:30:28Z",
-    "updated_at": "2026-11-23T02:32:59Z",
+    "updated_at": "2026-11-30T07:32:26Z",
     "full_name": "star-history/star-history",
     "name": "star-history",
     "html_url": "https://github.com/star-history/star-history",
@@ -1413,7 +1413,7 @@
       "star",
       "star-history"
     ],
-    "stargazers_count": 9767,
+    "stargazers_count": 9797,
     "forks_count": 380,
     "owner": {
       "login": "star-history",
@@ -1427,7 +1427,7 @@
   },
   "theme-next/hexo-theme-next": {
     "created_at": "2017-12-31T17:04:21Z",
-    "updated_at": "2026-11-18T12:49:47Z",
+    "updated_at": "2026-11-25T23:58:30Z",
     "full_name": "theme-next/hexo-theme-next",
     "name": "hexo-theme-next",
     "html_url": "https://github.com/theme-next/hexo-theme-next",
@@ -1443,8 +1443,8 @@
       "hexo-theme",
       "theme-next"
     ],
-    "stargazers_count": 8201,
-    "forks_count": 1975,
+    "stargazers_count": 8202,
+    "forks_count": 1973,
     "owner": {
       "login": "theme-next",
       "html_url": "https://github.com/theme-next",
@@ -1457,7 +1457,7 @@
   },
   "twikoojs/twikoo": {
     "created_at": "2020-05-24T15:13:26Z",
-    "updated_at": "2026-11-22T10:50:58Z",
+    "updated_at": "2026-11-30T03:03:43Z",
     "full_name": "twikoojs/twikoo",
     "name": "twikoo",
     "html_url": "https://github.com/twikoojs/twikoo",
@@ -1477,8 +1477,8 @@
       "vercel",
       "vue"
     ],
-    "stargazers_count": 2322,
-    "forks_count": 544,
+    "stargazers_count": 2321,
+    "forks_count": 548,
     "owner": {
       "login": "twikoojs",
       "html_url": "https://github.com/twikoojs",
@@ -1491,7 +1491,7 @@
   },
   "walinejs/waline": {
     "created_at": "2020-10-31T07:37:33Z",
-    "updated_at": "2026-11-22T08:53:28Z",
+    "updated_at": "2026-11-30T02:39:17Z",
     "full_name": "walinejs/waline",
     "name": "waline",
     "html_url": "https://github.com/walinejs/waline",
@@ -1501,7 +1501,7 @@
     "visibility": "public",
     "is_template": false,
     "archived": false,
-    "language": "JavaScript",
+    "language": "TypeScript",
     "topics": [
       "aliyun",
       "baidu",
@@ -1522,7 +1522,7 @@
       "zeabur"
     ],
     "stargazers_count": 3158,
-    "forks_count": 652,
+    "forks_count": 651,
     "owner": {
       "login": "walinejs",
       "html_url": "https://github.com/walinejs",
@@ -1561,7 +1561,7 @@
   },
   "xnx3/translate": {
     "created_at": "2023-01-17T03:18:01Z",
-    "updated_at": "2026-11-22T13:50:29Z",
+    "updated_at": "2026-11-30T06:41:40Z",
     "full_name": "xnx3/translate",
     "name": "translate",
     "html_url": "https://github.com/xnx3/translate",
@@ -1573,8 +1573,8 @@
     "archived": false,
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 3127,
-    "forks_count": 487,
+    "stargazers_count": 3133,
+    "forks_count": 488,
     "owner": {
       "login": "xnx3",
       "html_url": "https://github.com/xnx3",
