@@ -56,7 +56,7 @@
   },
   "Lruihao/auto-changelog-plus": {
     "created_at": "2025-08-30T15:40:19Z",
-    "updated_at": "2026-05-18T09:22:15Z",
+    "updated_at": "2026-12-20T13:33:39Z",
     "full_name": "Lruihao/auto-changelog-plus",
     "name": "auto-changelog-plus",
     "html_url": "https://github.com/Lruihao/auto-changelog-plus",
@@ -73,7 +73,7 @@
       "conventional-commits",
       "semver"
     ],
-    "stargazers_count": 1,
+    "stargazers_count": 2,
     "forks_count": 0,
     "owner": {
       "login": "Lruihao",
@@ -598,7 +598,7 @@
   },
   "SchemaStore/schemastore": {
     "created_at": "2014-11-18T01:02:10Z",
-    "updated_at": "2026-12-14T12:04:26Z",
+    "updated_at": "2026-12-19T13:40:34Z",
     "full_name": "SchemaStore/schemastore",
     "name": "schemastore",
     "html_url": "https://github.com/SchemaStore/schemastore",
@@ -610,8 +610,8 @@
     "archived": false,
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 3905,
-    "forks_count": 2464,
+    "stargazers_count": 3902,
+    "forks_count": 2480,
     "owner": {
       "login": "SchemaStore",
       "html_url": "https://github.com/SchemaStore",
@@ -624,7 +624,7 @@
   },
   "Shimada666/v-code-diff": {
     "created_at": "2021-06-22T05:37:18Z",
-    "updated_at": "2026-11-19T22:15:33Z",
+    "updated_at": "2026-12-16T01:21:56Z",
     "full_name": "Shimada666/v-code-diff",
     "name": "v-code-diff",
     "html_url": "https://github.com/Shimada666/v-code-diff",
@@ -641,7 +641,7 @@
       "vue",
       "vue3"
     ],
-    "stargazers_count": 520,
+    "stargazers_count": 519,
     "forks_count": 77,
     "owner": {
       "login": "Shimada666",
@@ -655,7 +655,7 @@
   },
   "gohugoio/hugo": {
     "created_at": "2013-07-04T15:26:26Z",
-    "updated_at": "2026-12-14T13:29:34Z",
+    "updated_at": "2026-12-21T04:55:00Z",
     "full_name": "gohugoio/hugo",
     "name": "hugo",
     "html_url": "https://github.com/gohugoio/hugo",
@@ -675,21 +675,21 @@
       "hugo",
       "static-site-generator"
     ],
-    "stargazers_count": 90718,
-    "forks_count": 8531,
+    "stargazers_count": 90794,
+    "forks_count": 8538,
     "owner": {
       "login": "gohugoio",
       "html_url": "https://github.com/gohugoio",
       "avatar_url": "https://avatars.githubusercontent.com/u/29385237?v=4"
     },
     "readme": {
-      "content": "[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git\n[Go]: https://go.dev/doc/install\n[bep]: https://github.com/bep\n[bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug\n[contributing]: CONTRIBUTING.md\n[create a proposal]: https://github.com/gohugoio/hugo/issues/new?labels=Proposal%2C+NeedsTriage&template=feature_request.md\n[details]: https://gohugo.io/host-and-deploy/deploy-with-hugo-deploy/\n[documentation repository]: https://github.com/gohugoio/hugoDocs\n[documentation]: https://gohugo.io/documentation\n[dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd\n[features]: https://gohugo.io/about/features/\n[forum]: https://discourse.gohugo.io\n[friends]: https://github.com/gohugoio/hugo/graphs/contributors\n[hugo modules]: https://gohugo.io/hugo-modules/\n[installation]: https://gohugo.io/installation\n[issue queue]: https://github.com/gohugoio/hugo/issues\n[linux]: https://gohugo.io/installation/linux\n[macos]: https://gohugo.io/installation/macos\n[prebuilt binary]: https://github.com/gohugoio/hugo/releases/latest\n[requesting help]: https://discourse.gohugo.io/t/requesting-help/9132\n[spf13]: https://github.com/spf13\n[static site generator]: https://en.wikipedia.org/wiki/Static_site_generator\n[support]: https://discourse.gohugo.io\n[themes]: https://themes.gohugo.io/\n[website]: https://gohugo.io\n[windows]: https://gohugo.io/installation/windows\n\n<a href=\"https://gohugo.io/\"><img src=\"https://raw.githubusercontent.com/gohugoio/gohugoioTheme/master/static/images/hugo-logo-wide.svg?sanitize=true\" alt=\"Hugo\" width=\"565\"></a>\n\nA fast and flexible static site generator built with love by [bep][], [spf13][], and [friends][] in Go.\n\n---\n\n[![GoDoc](https://godoc.org/github.com/gohugoio/hugo?status.svg)](https://godoc.org/github.com/gohugoio/hugo)\n[![Tests on Linux, MacOS and Windows](https://github.com/gohugoio/hugo/workflows/Test/badge.svg)](https://github.com/gohugoio/hugo/actions?query=workflow%3ATest)\n\n[Website][] | [Installation][] | [Documentation][] | [Support][] | [Contributing][] | <a rel=\"me\" href=\"https://fosstodon.org/@gohugoio\">Mastodon</a>\n\n## Overview\n\nHugo is a [static site generator][] written in Go, optimized for speed and designed for flexibility. With its advanced templating system and fast asset pipelines, Hugo renders a complete site in seconds, often less.\n\nDue to its flexible framework, multilingual support, and powerful taxonomy system, Hugo is widely used to create:\n\n- Corporate, government, nonprofit, education, news, event, and project sites\n- Documentation sites\n- Image portfolios\n- Landing pages\n- Business, professional, and personal blogs\n- Resumes and CVs\n\nUse Hugo's embedded web server during development to instantly see changes to content, structure, behavior, and presentation. Then deploy the site to your host, or push changes to your Git provider for automated builds and deployment.\n\nHugo's fast asset pipelines include:\n\n- CSS Processing &ndash; Bundle, transform, minify, create source maps, perform SRI hashing, and integrate with PostCSS.\n- Image processing &ndash; Convert, resize, crop, rotate, adjust colors, apply filters, overlay text and images, and extract metadata\n- JavaScript bundling &ndash; Transpile TypeScript and JSX to JavaScript, bundle, tree shake, minify, create source maps, and perform SRI hashing.\n- Sass processing &ndash; Transpile Sass to CSS, bundle, tree shake, minify, create source maps, perform SRI hashing, and integrate with PostCSS\n- Tailwind CSS processing &ndash; Compile Tailwind CSS utility classes into standard CSS, bundle, tree shake, optimize, minify, perform SRI hashing, and integrate with PostCSS\n\nAnd with [Hugo Modules][], you can share content, assets, data, translations, themes, templates, and configuration with other projects via public or private Git repositories.\n\nSee the [features][] section of the documentation for a comprehensive summary of Hugo's capabilities.\n\n## Sponsors\n\n<p>&nbsp;</p>\n<p float=\"left\">\n  <a href=\"https://www.jetbrains.com/go/?utm_source=OSS&utm_medium=referral&utm_campaign=hugo\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/gohugoio/hugoDocs/master/assets/images/sponsors/goland.svg\" width=\"200\" alt=\"The complete IDE crafted for professional Go developers.\"></a>\n  &nbsp;&nbsp;&nbsp;\n    <a href=\"https://cloudcannon.com/hugo-cms/?utm_campaign=HugoSponsorship&utm_source=sponsor&utm_content=gohugo\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/gohugoio/hugoDocs/master/assets/images/sponsors/cloudcannon-cms-logo.svg\" width=\"200\" alt=\"CloudCannon\"></a>\n</p>\n\n## Editions\n\nHugo is available in two editions. Use the standard edition unless you need additional features.\n\nFeature|standard|deploy\n:--|:-:|:-:\nCore features|:heavy_check_mark:|:heavy_check_mark:\nDirect cloud deployment (1)|:x:|:heavy_check_mark:\n\n(1) Deploy your site directly to a Google Cloud Storage bucket, an AWS S3 bucket, or an Azure Storage container. See&nbsp;[details][].\n\n## Installation\n\nInstall Hugo from a [prebuilt binary][], package manager, or package repository. Please see the installation instructions for your operating system:\n\n- [macOS][]\n- [Linux][]\n- [Windows][]\n- [DragonFly BSD, FreeBSD, NetBSD, and OpenBSD][]\n\n## Build from source\n\nTo build Hugo from source you must install:\n\n1. [Git][]\n1. [Go][] version 1.27.0 or later\n\n### Standard edition\n\nTo build and install the standard edition:\n\n```sh\nCGO_ENABLED=0 go install github.com/gohugoio/hugo@latest\n```\n\n### Deploy edition\n\nTo build and install the deploy edition:\n\n```sh\nCGO_ENABLED=0 go install -tags withdeploy github.com/gohugoio/hugo@latest\n```\n\n## Documentation\n\nHugo's [documentation][] includes installation instructions, a quick start guide, conceptual explanations, reference information, and examples.\n\nPlease submit documentation issues and pull requests to the [documentation repository][].\n\n## Support\n\nPlease **do not use the issue queue** for questions or troubleshooting. Unless you are certain that your issue is a software defect, use the [forum][].\n\nHugo's [forum][] is an active community of users and developers who answer questions, share knowledge, and provide examples. A quick search of over 20,000 topics will often answer your question. Please be sure to read about [requesting help][] before asking your first question.\n\n## Contributing\n\nYou can contribute to the Hugo project by:\n\n- Answering questions on the [forum][]\n- Improving the [documentation][]\n- Monitoring the [issue queue][]\n- Creating or improving [themes][]\n- Squashing [bugs][]\n\nPlease submit documentation issues and pull requests to the [documentation repository][].\n\nIf you have an idea for an enhancement or new feature, create a new topic on the [forum][] in the \"Feature\" category. This will help you to:\n\n- Determine if the capability already exists\n- Measure interest\n- Refine the concept\n\nIf there is sufficient interest, [create a proposal][]. Do not submit a pull request until the project lead accepts the proposal.\n\nFor a complete guide to contributing to Hugo, see the [Contribution Guide](CONTRIBUTING.md).\n\n## License\n\nFor the Hugo source code, see [LICENSE](/LICENSE).\n\nWe also bundle some libraries in binary/WASM form:\n\n- [libwebp](https://github.com/webmproject/libwebp), [BSD-3-Clause license](https://github.com/webmproject/libwebp?tab=BSD-3-Clause-1-ov-file#readme)\n- [Katex](https://github.com/KaTeX/KaTeX), [MIT license](https://github.com/KaTeX/KaTeX?tab=MIT-1-ov-file#readme)\n- [QuickJS](https://github.com/bellard/quickjs?tab=License-1-ov-file#readme), [License](https://github.com/bellard/quickjs?tab=License-1-ov-file#readme)\n",
+      "content": "[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git\n[Go]: https://go.dev/doc/install\n[bep]: https://github.com/bep\n[bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug\n[contributing]: CONTRIBUTING.md\n[create a proposal]: https://github.com/gohugoio/hugo/issues/new?labels=Proposal%2C+NeedsTriage&template=feature_request.md\n[details]: https://gohugo.io/host-and-deploy/deploy-with-hugo/\n[documentation repository]: https://github.com/gohugoio/hugoDocs\n[documentation]: https://gohugo.io/documentation/\n[dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd/\n[features]: https://gohugo.io/about/features/\n[forum]: https://discourse.gohugo.io\n[friends]: https://github.com/gohugoio/hugo/graphs/contributors\n[hugo modules]: https://gohugo.io/hugo-modules/\n[installation]: https://gohugo.io/installation/\n[issue queue]: https://github.com/gohugoio/hugo/issues\n[linux]: https://gohugo.io/installation/linux/\n[macos]: https://gohugo.io/installation/macos/\n[prebuilt binary]: https://github.com/gohugoio/hugo/releases/latest\n[requesting help]: https://discourse.gohugo.io/t/requesting-help/9132\n[spf13]: https://github.com/spf13\n[static site generator]: https://en.wikipedia.org/wiki/Static_site_generator\n[support]: https://discourse.gohugo.io\n[themes]: https://themes.gohugo.io/\n[website]: https://gohugo.io/\n[windows]: https://gohugo.io/installation/windows/\n\n<a href=\"https://gohugo.io/\"><img src=\"https://raw.githubusercontent.com/gohugoio/gohugoioTheme/master/static/images/hugo-logo-wide.svg?sanitize=true\" alt=\"Hugo\" width=\"565\"></a>\n\nA fast and flexible static site generator built with love by [bep][], [spf13][], and [friends][] in Go.\n\n---\n\n[![GoDoc](https://godoc.org/github.com/gohugoio/hugo?status.svg)](https://godoc.org/github.com/gohugoio/hugo)\n[![Tests on Linux, MacOS and Windows](https://github.com/gohugoio/hugo/workflows/Test/badge.svg)](https://github.com/gohugoio/hugo/actions?query=workflow%3ATest)\n\n[Website][] | [Installation][] | [Documentation][] | [Support][] | [Contributing][] | <a rel=\"me\" href=\"https://fosstodon.org/@gohugoio\">Mastodon</a>\n\n## Overview\n\nHugo is a [static site generator][] written in Go, optimized for speed and designed for flexibility. With its advanced templating system and fast asset pipelines, Hugo renders a complete site in seconds, often less.\n\nDue to its flexible framework, multilingual support, and powerful taxonomy system, Hugo is widely used to create:\n\n- Corporate, government, nonprofit, education, news, event, and project sites\n- Documentation sites\n- Image portfolios\n- Landing pages\n- Business, professional, and personal blogs\n- Resumes and CVs\n\nUse Hugo's embedded web server during development to instantly see changes to content, structure, behavior, and presentation. Then deploy the site to your host, or push changes to your Git provider for automated builds and deployment.\n\nHugo's fast asset pipelines include:\n\n- CSS Processing &ndash; Bundle, transform, minify, create source maps, perform SRI hashing, and integrate with PostCSS.\n- Image processing &ndash; Convert, resize, crop, rotate, adjust colors, apply filters, overlay text and images, and extract metadata\n- JavaScript bundling &ndash; Transpile TypeScript and JSX to JavaScript, bundle, tree shake, minify, create source maps, and perform SRI hashing.\n- Sass processing &ndash; Transpile Sass to CSS, bundle, tree shake, minify, create source maps, perform SRI hashing, and integrate with PostCSS\n- Tailwind CSS processing &ndash; Compile Tailwind CSS utility classes into standard CSS, bundle, tree shake, optimize, minify, perform SRI hashing, and integrate with PostCSS\n\nAnd with [Hugo Modules][], you can share content, assets, data, translations, themes, templates, and configuration with other projects via public or private Git repositories.\n\nSee the [features][] section of the documentation for a comprehensive summary of Hugo's capabilities.\n\n## Sponsors\n\n<p>&nbsp;</p>\n<p float=\"left\">\n  <a href=\"https://www.jetbrains.com/go/?utm_source=OSS&utm_medium=referral&utm_campaign=hugo\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/gohugoio/hugoDocs/master/assets/images/sponsors/goland.svg\" width=\"200\" alt=\"The complete IDE crafted for professional Go developers.\"></a>\n  &nbsp;&nbsp;&nbsp;\n    <a href=\"https://cloudcannon.com/hugo-cms/?utm_campaign=HugoSponsorship&utm_source=sponsor&utm_content=gohugo\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/gohugoio/hugoDocs/master/assets/images/sponsors/cloudcannon-cms-logo.svg\" width=\"200\" alt=\"CloudCannon\"></a>\n</p>\n\n## Editions\n\nHugo is available in two editions. Use the standard edition unless you need additional features.\n\nFeature|standard|deploy\n:--|:-:|:-:\nCore features|:heavy_check_mark:|:heavy_check_mark:\nDirect cloud deployment (1)|:x:|:heavy_check_mark:\n\n(1) Deploy your site directly to a Google Cloud Storage bucket, an AWS S3 bucket, or an Azure Storage container. See&nbsp;[details][].\n\n## Installation\n\nInstall Hugo from a [prebuilt binary][], package manager, or package repository. Please see the installation instructions for your operating system:\n\n- [macOS][]\n- [Linux][]\n- [Windows][]\n- [DragonFly BSD, FreeBSD, NetBSD, and OpenBSD][]\n\n## Build from source\n\nTo build Hugo from source you must install:\n\n1. [Git][]\n1. [Go][] version 1.27.0 or later\n\n### Standard edition\n\nTo build and install the standard edition:\n\n```sh\nCGO_ENABLED=0 go install github.com/gohugoio/hugo@latest\n```\n\n### Deploy edition\n\nTo build and install the deploy edition:\n\n```sh\nCGO_ENABLED=0 go install -tags withdeploy github.com/gohugoio/hugo@latest\n```\n\n## Documentation\n\nHugo's [documentation][] includes installation instructions, a quick start guide, conceptual explanations, reference information, and examples.\n\nPlease submit documentation issues and pull requests to the [documentation repository][].\n\n## Support\n\nPlease **do not use the issue queue** for questions or troubleshooting. Unless you are certain that your issue is a software defect, use the [forum][].\n\nHugo's [forum][] is an active community of users and developers who answer questions, share knowledge, and provide examples. A quick search of over 20,000 topics will often answer your question. Please be sure to read about [requesting help][] before asking your first question.\n\n## Contributing\n\nYou can contribute to the Hugo project by:\n\n- Answering questions on the [forum][]\n- Improving the [documentation][]\n- Monitoring the [issue queue][]\n- Creating or improving [themes][]\n- Squashing [bugs][]\n\nPlease submit documentation issues and pull requests to the [documentation repository][].\n\nIf you have an idea for an enhancement or new feature, create a new topic on the [forum][] in the \"Feature\" category. This will help you to:\n\n- Determine if the capability already exists\n- Measure interest\n- Refine the concept\n\nIf there is sufficient interest, [create a proposal][]. Do not submit a pull request until the project lead accepts the proposal.\n\nFor a complete guide to contributing to Hugo, see the [Contribution Guide](CONTRIBUTING.md).\n\n## License\n\nFor the Hugo source code, see [LICENSE](/LICENSE).\n\nWe also bundle some libraries in binary/WASM form:\n\n- [libwebp](https://github.com/webmproject/libwebp), [BSD-3-Clause license](https://github.com/webmproject/libwebp?tab=BSD-3-Clause-1-ov-file#readme)\n- [Katex](https://github.com/KaTeX/KaTeX), [MIT license](https://github.com/KaTeX/KaTeX?tab=MIT-1-ov-file#readme)\n- [QuickJS](https://github.com/bellard/quickjs?tab=License-1-ov-file#readme), [License](https://github.com/bellard/quickjs?tab=License-1-ov-file#readme)\n",
       "html_url": "https://github.com/gohugoio/hugo/blob/master/README.md"
     }
   },
   "hugo-fixit/FixIt": {
     "created_at": "2021-12-16T03:35:27Z",
-    "updated_at": "2026-12-11T17:41:55Z",
+    "updated_at": "2026-12-15T23:19:54Z",
     "full_name": "hugo-fixit/FixIt",
     "name": "FixIt",
     "html_url": "https://github.com/hugo-fixit/FixIt",
@@ -712,7 +712,7 @@
       "pwa",
       "pwa-app"
     ],
-    "stargazers_count": 1125,
+    "stargazers_count": 1124,
     "forks_count": 142,
     "owner": {
       "login": "hugo-fixit",
@@ -1288,7 +1288,7 @@
   },
   "mdn/translated-content": {
     "created_at": "2020-12-08T19:38:24Z",
-    "updated_at": "2026-12-13T22:39:36Z",
+    "updated_at": "2026-12-20T13:06:09Z",
     "full_name": "mdn/translated-content",
     "name": "translated-content",
     "html_url": "https://github.com/mdn/translated-content",
@@ -1307,8 +1307,8 @@
       "web-development",
       "web-platform"
     ],
-    "stargazers_count": 2058,
-    "forks_count": 8328,
+    "stargazers_count": 2059,
+    "forks_count": 8333,
     "owner": {
       "login": "mdn",
       "html_url": "https://github.com/mdn",
@@ -1353,7 +1353,7 @@
   },
   "soybeanjs/soybean-admin": {
     "created_at": "2021-09-08T16:13:36Z",
-    "updated_at": "2026-12-14T13:04:04Z",
+    "updated_at": "2026-12-21T02:18:59Z",
     "full_name": "soybeanjs/soybean-admin",
     "name": "soybean-admin",
     "html_url": "https://github.com/soybeanjs/soybean-admin",
@@ -1378,8 +1378,8 @@
       "vue-admin",
       "vue3"
     ],
-    "stargazers_count": 15439,
-    "forks_count": 2558,
+    "stargazers_count": 15442,
+    "forks_count": 2551,
     "owner": {
       "login": "soybeanjs",
       "html_url": "https://github.com/soybeanjs",
@@ -1392,7 +1392,7 @@
   },
   "star-history/star-history": {
     "created_at": "2015-09-23T03:30:28Z",
-    "updated_at": "2026-12-14T13:00:08Z",
+    "updated_at": "2026-12-21T01:03:07Z",
     "full_name": "star-history/star-history",
     "name": "star-history",
     "html_url": "https://github.com/star-history/star-history",
@@ -1413,21 +1413,21 @@
       "star",
       "star-history"
     ],
-    "stargazers_count": 9857,
-    "forks_count": 384,
+    "stargazers_count": 9881,
+    "forks_count": 385,
     "owner": {
       "login": "star-history",
       "html_url": "https://github.com/star-history",
       "avatar_url": "https://avatars.githubusercontent.com/u/124480067?v=4"
     },
     "readme": {
-      "content": "<div align=\"center\">\n\n🧩 [**Also available as a Chrome extension**](https://chrome.google.com/webstore/detail/star-history/iijibbcdddbhokfepbblglfgdglnccfn)\n\n<a href=\"https://www.star-history.com/star-history/star-history\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=star-history/star-history&type=rank&theme=dark\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=star-history/star-history&type=rank\" />\n   <img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=star-history/star-history\" />\n </picture>\n</a>\n\n# :sparkles: Star History :sparkles:\n \n[**star-history.com**](https://star-history.com), **the de facto GitHub star history graph.**\n\n<img src=\"https://raw.githubusercontent.com/star-history/star-history/main/assets/nvidia-gtc-2026.webp\" />\n\n</div>\n\n---\n\n👇 **THIS** is a **`live`** chart. Follow [instruction](https://www.star-history.com/blog/how-to-use-github-star-history#how-to-embed-the-chart-in-your-readme) to embed yours.\n\n<a href=\"https://www.star-history.com/?repos=star-history%2Fstar-history&type=date&legend=top-left\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/chart?repos=star-history/star-history&type=date&theme=dark&legend=top-left&sealed_token=DYeTWCAopiiE2umbQNPumg8YbPnyodS4lGzIhhCvVVvIuGqF2y_EHByyowTpVnmds-frpmYYKc_awzVeAxZ7O3gT7Mu6l8V7DlZ8BaIkBoGcWPhLwZrdWA\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/chart?repos=star-history/star-history&type=date&legend=top-left&sealed_token=DYeTWCAopiiE2umbQNPumg8YbPnyodS4lGzIhhCvVVvIuGqF2y_EHByyowTpVnmds-frpmYYKc_awzVeAxZ7O3gT7Mu6l8V7DlZ8BaIkBoGcWPhLwZrdWA\" />\n   <img alt=\"Star History Chart\" src=\"https://api.star-history.com/chart?repos=star-history/star-history&type=date&legend=top-left&sealed_token=DYeTWCAopiiE2umbQNPumg8YbPnyodS4lGzIhhCvVVvIuGqF2y_EHByyowTpVnmds-frpmYYKc_awzVeAxZ7O3gT7Mu6l8V7DlZ8BaIkBoGcWPhLwZrdWA\" />\n </picture>\n</a>\n\n<div align=\"left\">\n  \n👇 **THIS** is also a **`live`** badge with global rank. Follow [instruction](https://www.star-history.com/star-history/star-history#badges) to embed yours.\n\n<p align=\"left\">\n <a href=\"https://www.star-history.com/star-history/star-history\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=star-history/star-history&type=rank&theme=dark\" />\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=star-history/star-history&type=rank\" />\n    <img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=star-history/star-history\" />\n  </picture>\n </a>\n</p>\n\n</div>\n\n## 🎁 Sponsors\n\n### Bytebase\n\n[Bytebase](https://bytebase.com?source=star-history) is an open source, web-based database schema change and version control tool for teams. Supporting MySQL, PostgreSQL, Oracle, MongoDB, Redis, Snowflake, ClickHouse, TiDB, Google Spanner.\n\n<a href=\"https://bytebase.com?source=star-history\"><img src=\"https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/bytebase/landing.webp\" /></a>\n\n### Dify\n\n[Dify](https://dify.ai/?utm_source=star-history) is an open source LLMOps platform that helps developers build AI applications more simply and quickly. Its core idea is to define various aspects of AI applications, including Prompts, Contexts, and Plugins, through declarative YAML files.\n\n<a href=\"https://dify.ai/?utm_source=star-history\"><img src=\"https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/dify/landing.webp\" /></a>\n\n### SerpApi\n\n[SerpApi](https://serpapi.com/?utm_source=starhistory) scrapes search engine results easily using a simple API, including Google, Google Maps, Amazon, and more\n\n<a href=\"https://serpapi.com/?utm_source=starhistory\"><img src=\"https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/serpapi/landing.webp\" /></a>\n\n### pgplex\n\n[pgplex](https://www.pgplex.com/?utm_source=starhistory) is the Postgres toolchain for humans and agents\n\n<a href=\"https://www.pgplex.com/?utm_source=starhistory\"><img src=\"https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/pgplex/landing.webp\" /></a>\n\n## ✨ Features\n\n- **Unique** **`sketch xkcd`** feeling **chart**;\n- **One-click** generation of **high-quality** image for chart;\n- Support **multiple chart view** mode **`based on date or timeline`**;\n- **Embed** the **real-time chart** into **`GitHub readme or other websites`** **(like the one we embed here on the top)**\n- And **various** useful **functions**:\n  - toggle **repo visibility**;\n  - **shortcut** to input repo;\n  - **share** on **`Twitter`** **quickly**;\n  - **support** input **multiple repos**;\n  - ...waiting **for you** to **find out!**\n\n## 🌠 Screenshots\n\n<a href=\"https://star-history.com\"><img width=\"800px\" src=\"https://user-images.githubusercontent.com/24653555/154391264-312b448b-f851-41bf-bb8d-4c21ec6795b6.gif\" />\n</a>\n\n### 🧩 [Free chrome extension](https://chrome.google.com/webstore/detail/star-history/iijibbcdddbhokfepbblglfgdglnccfn)\n\n<a href=\"https://chrome.google.com/webstore/detail/star-history/iijibbcdddbhokfepbblglfgdglnccfn\"><img width=\"800px\" src=\"https://user-images.githubusercontent.com/24653555/154391326-61b65d8f-3f9f-4432-b773-5988be75b0ea.png\" /></a>\n\n## 🏗 Development\n\n> We do not accept external contribution.\n\n**`Star-history`** is built using a **modern tech stack**: **`Next.js`** + **`TailwindCSS`**.\n\n### Prerequisites\n\n- [Node.js](https://nodejs.org/en/download/)\n- [pnpm](https://pnpm.io/)\n\n### Homepage\n\n**Homepage** of star-history with most of useful features and blogs about open source.\n\n```shell\ncd frontend && pnpm i && pnpm dev\n```\n\nThe website will be served at http://localhost:3000.\n\n### Chrome Extension\n\n**Chrome extension** supports the **basic chart viewer** as a **free** additional product.\n\n```shell\ncd frontend && pnpm build:ext\n```\n\nLoad the built `./dist` folder as **unpacked project** to chrome extensions page.\n\n### API Server\n\n**API server** is an **`experimental feature`**. It's mainly used to **generate chart `SVG`** image file that can be embedded into **`GitHub readme`**.\n\n```shell\ncd backend && pnpm i && pnpm dev\n```\n\nThe API server will be running on http://localhost:8080.\n",
+      "content": "<div align=\"center\">\n\n🧩 [**Also available as a Chrome extension**](https://chrome.google.com/webstore/detail/star-history/iijibbcdddbhokfepbblglfgdglnccfn)\n\n<a href=\"https://www.star-history.com/star-history/star-history\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=star-history/star-history&type=rank&theme=dark\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=star-history/star-history&type=rank\" />\n   <img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=star-history/star-history\" />\n </picture>\n</a>\n\n# :sparkles: Star History :sparkles:\n \n[**star-history.com**](https://star-history.com), **the de facto GitHub star history graph.**\n\n<img src=\"https://raw.githubusercontent.com/star-history/star-history/main/assets/nvidia-gtc-2026.webp\" />\n\n</div>\n\n---\n\n👇 **THIS** is a **`live`** chart. Follow [instruction](https://www.star-history.com/blog/how-to-use-github-star-history#how-to-embed-the-chart-in-your-readme) to embed yours.\n\n<a href=\"https://www.star-history.com/?repos=star-history%2Fstar-history&type=date&legend=top-left\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/chart?repos=star-history/star-history&type=date&theme=dark&legend=top-left&sealed_token=DYeTWCAopiiE2umbQNPumg8YbPnyodS4lGzIhhCvVVvIuGqF2y_EHByyowTpVnmds-frpmYYKc_awzVeAxZ7O3gT7Mu6l8V7DlZ8BaIkBoGcWPhLwZrdWA\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/chart?repos=star-history/star-history&type=date&legend=top-left&sealed_token=DYeTWCAopiiE2umbQNPumg8YbPnyodS4lGzIhhCvVVvIuGqF2y_EHByyowTpVnmds-frpmYYKc_awzVeAxZ7O3gT7Mu6l8V7DlZ8BaIkBoGcWPhLwZrdWA\" />\n   <img alt=\"Star History Chart\" src=\"https://api.star-history.com/chart?repos=star-history/star-history&type=date&legend=top-left&sealed_token=DYeTWCAopiiE2umbQNPumg8YbPnyodS4lGzIhhCvVVvIuGqF2y_EHByyowTpVnmds-frpmYYKc_awzVeAxZ7O3gT7Mu6l8V7DlZ8BaIkBoGcWPhLwZrdWA\" />\n </picture>\n</a>\n\n<div align=\"left\">\n  \n👇 **THIS** is also a **`live`** badge with global rank. Follow [instruction](https://www.star-history.com/star-history/star-history#badges) to embed yours.\n\n<p align=\"left\">\n <a href=\"https://www.star-history.com/star-history/star-history\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=star-history/star-history&type=rank&theme=dark\" />\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=star-history/star-history&type=rank\" />\n    <img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=star-history/star-history\" />\n  </picture>\n </a>\n</p>\n\n</div>\n\n## 🎁 Sponsors\n\n### Bytebase\n\n[Bytebase](https://bytebase.com?source=star-history) is an open source, web-based database schema change and version control tool for teams. Supporting MySQL, PostgreSQL, Oracle, MongoDB, Redis, Snowflake, ClickHouse, TiDB, Google Spanner.\n\n<a href=\"https://bytebase.com?source=star-history\"><img src=\"https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/bytebase/landing.webp\" /></a>\n\n### Dify\n\n[Dify](https://dify.ai/?utm_source=star-history) is an open source LLMOps platform that helps developers build AI applications more simply and quickly. Its core idea is to define various aspects of AI applications, including Prompts, Contexts, and Plugins, through declarative YAML files.\n\n<a href=\"https://dify.ai/?utm_source=star-history\"><img src=\"https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/dify/landing.webp\" /></a>\n\n### SerpApi\n\n[SerpApi](https://serpapi.com/?utm_source=starhistory) scrapes search engine results easily using a simple API, including Google, Google Maps, Amazon, and more\n\n<a href=\"https://serpapi.com/?utm_source=starhistory\"><img src=\"https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/serpapi/landing.webp\" /></a>\n\n### ModelGo\n\n[ModelGo](https://modelgo.ai/?utm_source=star-history&utm_medium=sponsorship&utm_content=readme&campaign_id=star-history&ad_group_id=readme) is an enterprise-grade AI model gateway: one API for every major LLM, with workspace isolation, budget controls and usage auditing\n\n[![ModelGo AI model gateway](frontend/public/assets/ft/modelgo/ModelGo-README.png)](https://modelgo.ai/?utm_source=star-history&utm_medium=sponsorship&utm_content=readme&campaign_id=star-history&ad_group_id=readme)\n\n### pgplex\n\n[pgplex](https://www.pgplex.com/?utm_source=starhistory) is the Postgres toolchain for humans and agents\n\n<a href=\"https://www.pgplex.com/?utm_source=starhistory\"><img src=\"https://raw.githubusercontent.com/star-history/star-history/main/frontend/public/assets/ft/pgplex/landing.webp\" /></a>\n\n### SQLBat\n\n[SQLBat](https://sqlbat.com?utm_source=star-history) uses AI code review to flag risky Postgres changes in GitHub pull requests.\n\n[![SQLBat AI code review for Postgres](frontend/public/assets/ft/sqlbat/landing.webp)](https://sqlbat.com?utm_source=star-history)\n\n## ✨ Features\n\n- **Unique** **`sketch xkcd`** feeling **chart**;\n- **One-click** generation of **high-quality** image for chart;\n- Support **multiple chart view** mode **`based on date or timeline`**;\n- **Embed** the **real-time chart** into **`GitHub readme or other websites`** **(like the one we embed here on the top)**\n- And **various** useful **functions**:\n  - toggle **repo visibility**;\n  - **shortcut** to input repo;\n  - **share** on **`Twitter`** **quickly**;\n  - **support** input **multiple repos**;\n  - ...waiting **for you** to **find out!**\n\n## 🌠 Screenshots\n\n<a href=\"https://star-history.com\"><img width=\"800px\" src=\"https://user-images.githubusercontent.com/24653555/154391264-312b448b-f851-41bf-bb8d-4c21ec6795b6.gif\" />\n</a>\n\n### 🧩 [Free chrome extension](https://chrome.google.com/webstore/detail/star-history/iijibbcdddbhokfepbblglfgdglnccfn)\n\n<a href=\"https://chrome.google.com/webstore/detail/star-history/iijibbcdddbhokfepbblglfgdglnccfn\"><img width=\"800px\" src=\"https://user-images.githubusercontent.com/24653555/154391326-61b65d8f-3f9f-4432-b773-5988be75b0ea.png\" /></a>\n\n## 🏗 Development\n\n> We do not accept external contribution.\n\n**`Star-history`** is built using a **modern tech stack**: **`Next.js`** + **`TailwindCSS`**.\n\n### Prerequisites\n\n- [Node.js](https://nodejs.org/en/download/)\n- [pnpm](https://pnpm.io/)\n\n### Homepage\n\n**Homepage** of star-history with most of useful features and blogs about open source.\n\n```shell\ncd frontend && pnpm i && pnpm dev\n```\n\nThe website will be served at http://localhost:3000.\n\n### Chrome Extension\n\n**Chrome extension** supports the **basic chart viewer** as a **free** additional product.\n\n```shell\ncd frontend && pnpm build:ext\n```\n\nLoad the built `./dist` folder as **unpacked project** to chrome extensions page.\n\n### API Server\n\n**API server** is an **`experimental feature`**. It's mainly used to **generate chart `SVG`** image file that can be embedded into **`GitHub readme`**.\n\n```shell\ncd backend && pnpm i && pnpm dev\n```\n\nThe API server will be running on http://localhost:8080.\n",
       "html_url": "https://github.com/star-history/star-history/blob/main/README.md"
     }
   },
   "theme-next/hexo-theme-next": {
     "created_at": "2017-12-31T17:04:21Z",
-    "updated_at": "2026-12-12T11:28:20Z",
+    "updated_at": "2026-12-20T00:21:42Z",
     "full_name": "theme-next/hexo-theme-next",
     "name": "hexo-theme-next",
     "html_url": "https://github.com/theme-next/hexo-theme-next",
@@ -1443,8 +1443,8 @@
       "hexo-theme",
       "theme-next"
     ],
-    "stargazers_count": 8196,
-    "forks_count": 1969,
+    "stargazers_count": 8194,
+    "forks_count": 1965,
     "owner": {
       "login": "theme-next",
       "html_url": "https://github.com/theme-next",
@@ -1457,7 +1457,7 @@
   },
   "twikoojs/twikoo": {
     "created_at": "2020-05-24T15:13:26Z",
-    "updated_at": "2026-12-12T10:16:34Z",
+    "updated_at": "2026-12-18T17:46:14Z",
     "full_name": "twikoojs/twikoo",
     "name": "twikoo",
     "html_url": "https://github.com/twikoojs/twikoo",
@@ -1477,8 +1477,8 @@
       "vercel",
       "vue"
     ],
-    "stargazers_count": 2320,
-    "forks_count": 548,
+    "stargazers_count": 2319,
+    "forks_count": 552,
     "owner": {
       "login": "twikoojs",
       "html_url": "https://github.com/twikoojs",
@@ -1491,7 +1491,7 @@
   },
   "walinejs/waline": {
     "created_at": "2020-10-31T07:37:33Z",
-    "updated_at": "2026-12-14T07:51:52Z",
+    "updated_at": "2026-12-20T12:52:07Z",
     "full_name": "walinejs/waline",
     "name": "waline",
     "html_url": "https://github.com/walinejs/waline",
@@ -1521,8 +1521,8 @@
       "vercel",
       "zeabur"
     ],
-    "stargazers_count": 3169,
-    "forks_count": 659,
+    "stargazers_count": 3171,
+    "forks_count": 661,
     "owner": {
       "login": "walinejs",
       "html_url": "https://github.com/walinejs",
@@ -1561,7 +1561,7 @@
   },
   "xnx3/translate": {
     "created_at": "2023-01-17T03:18:01Z",
-    "updated_at": "2026-12-14T09:48:49Z",
+    "updated_at": "2026-12-19T16:24:40Z",
     "full_name": "xnx3/translate",
     "name": "translate",
     "html_url": "https://github.com/xnx3/translate",
@@ -1573,8 +1573,8 @@
     "archived": false,
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 3145,
-    "forks_count": 487,
+    "stargazers_count": 3146,
+    "forks_count": 486,
     "owner": {
       "login": "xnx3",
       "html_url": "https://github.com/xnx3",
