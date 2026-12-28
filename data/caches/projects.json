@@ -598,7 +598,7 @@
   },
   "SchemaStore/schemastore": {
     "created_at": "2014-11-18T01:02:10Z",
-    "updated_at": "2026-12-19T13:40:34Z",
+    "updated_at": "2026-12-27T05:30:44Z",
     "full_name": "SchemaStore/schemastore",
     "name": "schemastore",
     "html_url": "https://github.com/SchemaStore/schemastore",
@@ -610,8 +610,8 @@
     "archived": false,
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 3902,
-    "forks_count": 2480,
+    "stargazers_count": 3909,
+    "forks_count": 2515,
     "owner": {
       "login": "SchemaStore",
       "html_url": "https://github.com/SchemaStore",
@@ -655,7 +655,7 @@
   },
   "gohugoio/hugo": {
     "created_at": "2013-07-04T15:26:26Z",
-    "updated_at": "2026-12-21T04:55:00Z",
+    "updated_at": "2026-12-28T05:05:16Z",
     "full_name": "gohugoio/hugo",
     "name": "hugo",
     "html_url": "https://github.com/gohugoio/hugo",
@@ -675,8 +675,8 @@
       "hugo",
       "static-site-generator"
     ],
-    "stargazers_count": 90794,
-    "forks_count": 8538,
+    "stargazers_count": 91093,
+    "forks_count": 8496,
     "owner": {
       "login": "gohugoio",
       "html_url": "https://github.com/gohugoio",
@@ -689,7 +689,7 @@
   },
   "hugo-fixit/FixIt": {
     "created_at": "2021-12-16T03:35:27Z",
-    "updated_at": "2026-12-15T23:19:54Z",
+    "updated_at": "2026-12-24T08:43:15Z",
     "full_name": "hugo-fixit/FixIt",
     "name": "FixIt",
     "html_url": "https://github.com/hugo-fixit/FixIt",
@@ -712,7 +712,7 @@
       "pwa",
       "pwa-app"
     ],
-    "stargazers_count": 1124,
+    "stargazers_count": 1125,
     "forks_count": 142,
     "owner": {
       "login": "hugo-fixit",
@@ -1288,7 +1288,7 @@
   },
   "mdn/translated-content": {
     "created_at": "2020-12-08T19:38:24Z",
-    "updated_at": "2026-12-20T13:06:09Z",
+    "updated_at": "2026-12-26T14:22:25Z",
     "full_name": "mdn/translated-content",
     "name": "translated-content",
     "html_url": "https://github.com/mdn/translated-content",
@@ -1307,8 +1307,8 @@
       "web-development",
       "web-platform"
     ],
-    "stargazers_count": 2059,
-    "forks_count": 8333,
+    "stargazers_count": 2062,
+    "forks_count": 8340,
     "owner": {
       "login": "mdn",
       "html_url": "https://github.com/mdn",
@@ -1353,7 +1353,7 @@
   },
   "soybeanjs/soybean-admin": {
     "created_at": "2021-09-08T16:13:36Z",
-    "updated_at": "2026-12-21T02:18:59Z",
+    "updated_at": "2026-12-27T14:39:01Z",
     "full_name": "soybeanjs/soybean-admin",
     "name": "soybean-admin",
     "html_url": "https://github.com/soybeanjs/soybean-admin",
@@ -1378,8 +1378,8 @@
       "vue-admin",
       "vue3"
     ],
-    "stargazers_count": 15442,
-    "forks_count": 2551,
+    "stargazers_count": 15453,
+    "forks_count": 2550,
     "owner": {
       "login": "soybeanjs",
       "html_url": "https://github.com/soybeanjs",
@@ -1392,7 +1392,7 @@
   },
   "star-history/star-history": {
     "created_at": "2015-09-23T03:30:28Z",
-    "updated_at": "2026-12-21T01:03:07Z",
+    "updated_at": "2026-12-28T05:20:38Z",
     "full_name": "star-history/star-history",
     "name": "star-history",
     "html_url": "https://github.com/star-history/star-history",
@@ -1413,8 +1413,8 @@
       "star",
       "star-history"
     ],
-    "stargazers_count": 9881,
-    "forks_count": 385,
+    "stargazers_count": 9917,
+    "forks_count": 383,
     "owner": {
       "login": "star-history",
       "html_url": "https://github.com/star-history",
@@ -1427,7 +1427,7 @@
   },
   "theme-next/hexo-theme-next": {
     "created_at": "2017-12-31T17:04:21Z",
-    "updated_at": "2026-12-20T00:21:42Z",
+    "updated_at": "2026-12-26T20:22:41Z",
     "full_name": "theme-next/hexo-theme-next",
     "name": "hexo-theme-next",
     "html_url": "https://github.com/theme-next/hexo-theme-next",
@@ -1443,8 +1443,8 @@
       "hexo-theme",
       "theme-next"
     ],
-    "stargazers_count": 8194,
-    "forks_count": 1965,
+    "stargazers_count": 8192,
+    "forks_count": 1964,
     "owner": {
       "login": "theme-next",
       "html_url": "https://github.com/theme-next",
@@ -1457,7 +1457,7 @@
   },
   "twikoojs/twikoo": {
     "created_at": "2020-05-24T15:13:26Z",
-    "updated_at": "2026-12-18T17:46:14Z",
+    "updated_at": "2026-12-27T09:43:47Z",
     "full_name": "twikoojs/twikoo",
     "name": "twikoo",
     "html_url": "https://github.com/twikoojs/twikoo",
@@ -1477,8 +1477,8 @@
       "vercel",
       "vue"
     ],
-    "stargazers_count": 2319,
-    "forks_count": 552,
+    "stargazers_count": 2321,
+    "forks_count": 551,
     "owner": {
       "login": "twikoojs",
       "html_url": "https://github.com/twikoojs",
@@ -1491,7 +1491,7 @@
   },
   "walinejs/waline": {
     "created_at": "2020-10-31T07:37:33Z",
-    "updated_at": "2026-12-20T12:52:07Z",
+    "updated_at": "2026-12-27T03:20:35Z",
     "full_name": "walinejs/waline",
     "name": "waline",
     "html_url": "https://github.com/walinejs/waline",
@@ -1503,10 +1503,9 @@
     "archived": false,
     "language": "TypeScript",
     "topics": [
-      "aliyun",
-      "baidu",
       "blog",
       "cloudbase",
+      "cloudflare-workers",
       "comment",
       "comment-system",
       "disqus",
@@ -1518,18 +1517,17 @@
       "self-hosted",
       "sqlite",
       "tidb",
-      "vercel",
-      "zeabur"
+      "vercel"
     ],
-    "stargazers_count": 3171,
-    "forks_count": 661,
+    "stargazers_count": 3178,
+    "forks_count": 668,
     "owner": {
       "login": "walinejs",
       "html_url": "https://github.com/walinejs",
       "avatar_url": "https://avatars.githubusercontent.com/u/76174058?v=4"
     },
     "readme": {
-      "content": "<!-- markdownlint-disable MD033 MD041 -->\n\n<img src=\"./assets/logo.png\" width=\"200\" align=\"right\" alt=\"Waline logo\" />\n\n# Waline\n\n![Author](https://img.shields.io/badge/author-lizheming,%20Mr.Hope-blue?style=for-the-badge) ![License](https://img.shields.io/github/license/walinejs/waline?style=for-the-badge) [![qq](https://img.shields.io/badge/qq-waline交流群-f75137?logo=TencentQQ&style=for-the-badge)](https://jq.qq.com/?_wv=1027&k=bKoVBppG) [![telegram](https://img.shields.io/badge/telegram-walinejs-2ca5e0?logo=telegram&style=for-the-badge)](https://t.me/walinejs)\n\n![npm version](https://img.shields.io/npm/v/@waline/client?color=critical&logo=npm&style=flat-square&label=@waline/client) ![npm bundle size (scoped)](https://img.shields.io/bundlephobia/minzip/@waline/client?style=flat-square&label=@waline/client%20size) ![downloads](https://img.shields.io/npm/dm/@waline/vercel?style=flat-square&label=@waline/vercel%20downloads) [![jsDelivr hits](https://data.jsdelivr.com/v1/package/npm/@waline/client/badge)](https://www.jsdelivr.com/package/npm/@waline/client)\n\n![npm version](https://img.shields.io/npm/v/@waline/vercel?color=critical&logo=npm&style=flat-square&label=@waline/vercel)\n\nA simple comment system with backend support.\n\n---\n\n> [中文 README](https://github.com/walinejs/waline/blob/main/README_CN.md) | [日本語 README](https://github.com/walinejs/waline/blob/main/README_JA.md)\n\n## Documentation\n\n### [English](https://waline.js.org/en/) | [简体中文](https://waline.js.org/)\n\n## Feature\n\n- Fast\n- **Really** Safe\n- Support full markdown syntax\n- Simple and lightweight\n- Deploy free!\n- Multiple deployment and storage service support, at least 243 deployment choice!\n\n- |                                                 | Waline                                                               |                                    |\n  | ----------------------------------------------- | -------------------------------------------------------------------- | ---------------------------------- |\n  | **Client**                                      | **Server**                                                           | **Storage**                        |\n  | [@waline/client](https://waline.js.org)         | [Vercel](https://vercel.com)                                         | PostgreSQL                         |\n  | [MiniValine](https://minivaline.js.org/)        | [CloudBase](https://cloudbase.net/)                                  | MySQL                              |\n  | [sodesu](https://github.com/BeiyanYunyi/sodesu) | [Baidu Cloud CFC](https://console.bce.baidu.com/cfc/#/cfc/functions) | SQLite                             |\n  |                                                 | [Alibaba Cloud FC](https://fc.console.aliyun.com/)                   | [TiDB](https://tidbcloud.com/)     |\n  |                                                 | [Alibaba Cloud ComputeNest](https://computenest.console.aliyun.com)  | [MongoDB](https://mongodb.com)     |\n  |                                                 | [Railway](https://railway.app)                                       | [CloudBase](https://cloudbase.net) |\n  |                                                 | [Render](https://render.com)                                         | [GitHub](https://github.com)       |\n  |                                                 | [Zeabur](https://zeabur.com)                                         |                                    |\n  |                                                 | [Netlify](https://netlify.com)                                       |                                    |\n  |                                                 | Docker                                                               |                                    |\n  |                                                 | self host                                                            |                                    |\n\n## Todo\n\n- [x] Email notification\n- [x] Wechat notification\n- [x] QQ notification\n- [x] Telegram notification\n- [x] Akismet\n- [x] Article counter\n- [x] i18n\n- [x] Custom language\n- [x] Login support\n- [x] Comment management\n- [x] Support delete comment\n- [x] More database support\n- [x] Limit the frequency of comments posted by IP\n- [x] Comment keyword restrictions\n- [x] IP disallow list\n- [x] Duplicate content check\n- [x] CloudBase deploy support\n- [x] Social account login\n- [x] Sticky Comment\n- [x] Comment Like\n- [ ] AWS, GCP, Azure deploy support\n\nWe **really** welcome you to contribute to waline!\n\n## Contact\n\nYou can contact me through [discussions](https://github.com/walinejs/waline/discussions). Join our [telegram](https://t.me/walinejs) group or scan [QQ group](https://qm.qq.com/cgi-bin/qm/qr?k=rPZvq_EBfwQa6QZX7sToVlhH49c6ed0R&jump_from=webapi) qrcode to communicate about waline!\n\n<a href=\"https://qm.qq.com/cgi-bin/qm/qr?k=rPZvq_EBfwQa6QZX7sToVlhH49c6ed0R&jump_from=webapi\" target=\"_blank\">\n  <img src=\"./assets/qqgroup.jpg\" width=\"300\" alt=\"qq group qrcode\" />\n</a>\n\n## Contributors\n\nYour contributions enrich the open-source community, fostering learning, inspiration, and innovation. We deeply value your involvement. Thank you for being a vital part of our community! 🥰\n\n[![Contributors](https://contrib.rocks/image?repo=walinejs/waline)](https://github.com/walinejs/waline/graphs/contributors)\n\n## License\n\n[GPL-2.0](https://github.com/walinejs/waline/blob/main/LICENSE)\n",
+      "content": "<!-- markdownlint-disable MD033 MD041 -->\n\n<img src=\"./assets/logo.png\" width=\"200\" align=\"right\" alt=\"Waline logo\" />\n\n# Waline\n\n![Author](https://img.shields.io/badge/author-lizheming,%20Mr.Hope-blue?style=for-the-badge) ![License](https://img.shields.io/github/license/walinejs/waline?style=for-the-badge) [![qq](https://img.shields.io/badge/qq-waline交流群-f75137?logo=TencentQQ&style=for-the-badge)](https://jq.qq.com/?_wv=1027&k=bKoVBppG) [![telegram](https://img.shields.io/badge/telegram-walinejs-2ca5e0?logo=telegram&style=for-the-badge)](https://t.me/walinejs)\n\n![npm version](https://img.shields.io/npm/v/@waline/client?color=critical&logo=npm&style=flat-square&label=@waline/client) ![npm bundle size (scoped)](https://img.shields.io/bundlephobia/minzip/@waline/client?style=flat-square&label=@waline/client%20size) ![downloads](https://img.shields.io/npm/dm/@waline/vercel?style=flat-square&label=@waline/vercel%20downloads) [![jsDelivr hits](https://data.jsdelivr.com/v1/package/npm/@waline/client/badge)](https://www.jsdelivr.com/package/npm/@waline/client)\n\n![npm version](https://img.shields.io/npm/v/@waline/vercel?color=critical&logo=npm&style=flat-square&label=@waline/vercel)\n\nA simple comment system with backend support.\n\n---\n\n> [中文 README](https://github.com/walinejs/waline/blob/main/README_CN.md) | [日本語 README](https://github.com/walinejs/waline/blob/main/README_JA.md)\n\n## Documentation\n\n### [English](https://waline.js.org/en/) | [简体中文](https://waline.js.org/)\n\n## Feature\n\n- Fast\n- **Really** Safe\n- Support full markdown syntax\n- Simple and lightweight\n- Deploy free!\n- Supports multiple deployment platforms and storage services\n\n- |                                                 | Waline                                                                  |                                                        |\n  | ----------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------ |\n  | **Client**                                      | **Server**                                                              | **Storage**                                            |\n  | [@waline/client](https://waline.js.org)         | [Vercel](https://vercel.com)                                            | PostgreSQL                                             |\n  | [MiniValine](https://minivaline.js.org/)        | [CloudBase](https://cloudbase.net/)                                     | MySQL                                                  |\n  | [sodesu](https://github.com/BeiyanYunyi/sodesu) | [Baidu Cloud CFC](https://console.bce.baidu.com/cfc/#/cfc/functions)    | SQLite                                                 |\n  |                                                 | [Alibaba Cloud FC](https://fc.console.aliyun.com/)                      | [TiDB](https://tidbcloud.com/)                         |\n  |                                                 | [Alibaba Cloud ComputeNest](https://computenest.console.aliyun.com)     | [MongoDB](https://mongodb.com)                         |\n  |                                                 | [Railway](https://railway.app)                                          | [CloudBase](https://cloudbase.net)                     |\n  |                                                 | [Render](https://render.com)                                            | [GitHub](https://github.com)                           |\n  |                                                 | [Netlify](https://netlify.com)                                          |                                                        |\n  |                                                 | Docker                                                                  |                                                        |\n  |                                                 | self host                                                               |                                                        |\n  |                                                 | [Cloudflare Workers](https://waline.js.org/en/guide/deploy/worker.html) | [Cloudflare D1](https://developers.cloudflare.com/d1/) |\n\n  The official `@waline/worker` package supports Cloudflare Workers with a built-in Cloudflare D1 storage adapter. Other Web runtimes can use a custom `models` adapter for persistent storage.\n\n  [Migrating off Zeabur](https://waline.js.org/en/guide/deploy/zeabur.html)\n\n## Todo\n\n- [x] Email notification\n- [x] Wechat notification\n- [x] QQ notification\n- [x] Telegram notification\n- [x] Akismet\n- [x] Article counter\n- [x] i18n\n- [x] Custom language\n- [x] Login support\n- [x] Comment management\n- [x] Support delete comment\n- [x] More database support\n- [x] Limit the frequency of comments posted by IP\n- [x] Comment keyword restrictions\n- [x] IP disallow list\n- [x] Duplicate content check\n- [x] CloudBase deploy support\n- [x] Social account login\n- [x] Sticky Comment\n- [x] Comment Like\n- [ ] AWS, GCP, Azure deploy support\n\nWe **really** welcome you to contribute to waline!\n\n## Contact\n\nYou can contact me through [discussions](https://github.com/walinejs/waline/discussions). Join our [telegram](https://t.me/walinejs) group or scan [QQ group](https://qm.qq.com/cgi-bin/qm/qr?k=rPZvq_EBfwQa6QZX7sToVlhH49c6ed0R&jump_from=webapi) qrcode to communicate about waline!\n\n<a href=\"https://qm.qq.com/cgi-bin/qm/qr?k=rPZvq_EBfwQa6QZX7sToVlhH49c6ed0R&jump_from=webapi\" target=\"_blank\">\n  <img src=\"./assets/qqgroup.jpg\" width=\"300\" alt=\"qq group qrcode\" />\n</a>\n\n## Contributors\n\nYour contributions enrich the open-source community, fostering learning, inspiration, and innovation. We deeply value your involvement. Thank you for being a vital part of our community! 🥰\n\n[![Contributors](https://contrib.rocks/image?repo=walinejs/waline)](https://github.com/walinejs/waline/graphs/contributors)\n\n## License\n\n[GPL-2.0](https://github.com/walinejs/waline/blob/main/LICENSE)\n",
       "html_url": "https://github.com/walinejs/waline/blob/main/README.md"
     }
   },
@@ -1548,7 +1546,7 @@
     "language": "Less",
     "topics": [],
     "stargazers_count": 247,
-    "forks_count": 101,
+    "forks_count": 100,
     "owner": {
       "login": "xCss",
       "html_url": "https://github.com/xCss",
@@ -1561,7 +1559,7 @@
   },
   "xnx3/translate": {
     "created_at": "2023-01-17T03:18:01Z",
-    "updated_at": "2026-12-19T16:24:40Z",
+    "updated_at": "2026-12-27T11:32:39Z",
     "full_name": "xnx3/translate",
     "name": "translate",
     "html_url": "https://github.com/xnx3/translate",
@@ -1573,7 +1571,7 @@
     "archived": false,
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 3146,
+    "stargazers_count": 3150,
     "forks_count": 486,
     "owner": {
       "login": "xnx3",
